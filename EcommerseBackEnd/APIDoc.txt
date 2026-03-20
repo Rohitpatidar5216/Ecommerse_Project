@@ -1,0 +1,718 @@
+//Customer Register
+
+1.URL:http://localhost:5000/register
+Request Type:POST 
+Request Body :{
+    "name":"Rahul Sharma",
+    "email":"rahulsharma@gmail.com",
+    "password":"12345",
+    "mobile":"8987876582",
+   "state":"M.P",
+    "city":"Ujjain",
+    "pincode":"456337"
+    "gender":"Male"
+}
+Response:{
+    "status": true,
+    "record": {
+        "name": "rahul sharma",
+        "email": "rahulsharma@gmail.com",
+        "password": "$2b$10$ppEE62wXbYporeXizJUn9O5Tr1hAWYsU4/fJKt6DRTgQMSonJq8Lm",
+        "mobile": "8987876544",
+        "address": {
+            "state": "M.P",
+            "city": "Ujjain",
+            "pincode": "456335",
+            "_id": "679df40fcc2ab65138ff78f9"
+        },
+        "gender": "Male",
+        "role": "customer",
+        "status": 0,
+        "info": "Sat Feb 01 2025 15:34:57 GMT+0530 (India Standard Time)",
+        "_id": "679df40fcc2ab65138ff78f8",
+        "__v": 0
+    },
+    "msg": "Customer Register Successfully"
+}
+=======================
+//Customer Login
+2.URL:http://localhost:5000/login
+Request Body : {
+    "email":"rahulsharma@gmail.com",
+    "password":"12345"
+}
+Response:{
+    "status": true,
+    "record": {
+        "_id": "676273b5e5b2adb75d0d60eb",
+        "name": "rahul sharma",
+        "email": "rahulsharma@gmail.com",
+        "password": "$2b$10$j6WKeyyluDlOnMwAifcCI.2YbGRxQE0XEEBqg94u7lo4QFswZl.gS",
+        "mobile": "8987876582",
+        "address": {
+            "state": "M.P",
+            "city": "Ujjain",
+            "pincode": "456337",
+            "_id": "676273b5e5b2adb75d0d60ec"
+        },
+        "gender": "Male",
+        "role": "customer",
+        "status": 0,
+        "info": "Wed Dec 18 2024 12:33:05 GMT+0530 (India Standard Time)",
+        "__v": 0
+    },
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjdXN0b21lcl9pZCI6IjY3NjI3M2I1ZTViMmFkYjc1ZDBkNjBlYiIsImlhdCI6MTczNDkzODY1MywiZXhwIjoxNzM1MzcwNjUzfQ.jaK9-TAmdBWlPFBDLBx_HXKDlSeCdU26GQCbwJEjAWE",
+    "msg": "Login Successfully"
+}
+
+===============
+3.URL:http://localhost:5000/admin/addproduct
+(form data)
+Request Type:POST
+Request Body:{ 
+    product_brand:Adidas,
+    product_variant_name:Sport Shoes, 
+    product_category:Shoes, 
+    product_max_retailprice:2999.99, 
+    product_sellingprice:2699.99, 
+    product_discount_percentage:10, 
+    product_size:7,8,9,10,11, 
+    product_description:Awesome Adidas Sport Shoes, 
+    product_quantity:1, 
+    product_availability:In Stock,
+    product_imageurl: images
+ }
+Response:
+{
+    "success": true,
+    "products": {
+        "product_brand": "Adidas",
+        "product_variant_name": "Sport Shoes",
+        "product_description": "Awesome Adidas Sport Shoes",
+        "product_category": "Shoes",
+        "product_max_retailprice": 2999.99,
+        "product_sellingprice": 2699.99,
+        "product_discount_percentage": 10,
+        "product_size": "7,8,9,10,11",
+        "product_quantity": 1,
+        "product_availability": "In Stock",
+        "product_imageurl": [
+            {
+                "type": "image/webp",
+                "name": "1734678404564_adidas_sport_shoes1.webp",
+                "path": "http://localhost:5000/multipleuploaddocuments/1734678404564_adidas_sport_shoes1.webp",
+                "size": 4220
+            },
+            {
+                "type": "image/webp",
+                "name": "1734678404564_adidas_sport_shoes2.webp",
+                "path": "http://localhost:5000/multipleuploaddocuments/1734678404564_adidas_sport_shoes2.webp",
+                "size": 3868
+            },
+            {
+                "type": "image/webp",
+                "name": "1734678404565_adidas_sport_shoes3.webp",
+                "path": "http://localhost:5000/multipleuploaddocuments/1734678404565_adidas_sport_shoes3.webp",
+                "size": 7430
+            },
+            {
+                "type": "image/webp",
+                "name": "1734678404568_adidas_sport_shoes4.webp",
+                "path": "http://localhost:5000/multipleuploaddocuments/1734678404568_adidas_sport_shoes4.webp",
+                "size": 3124
+            }
+        ],
+        "_id": "67651784c88012853d29d294",
+        "__v": 0
+    }
+}
+======================
+4.URL:http://localhost:5000/productList
+Request Type:GET
+Response:
+{
+    "status": true,
+    "products": [
+        {
+            "_id": "67651784c88012853d29d294",
+            "product_brand": "Adidas",
+            "product_variant_name": "Sport Shoes",
+            "product_description": "Awesome Adidas Sport Shoes",
+            "product_category": "Shoes",
+            "product_max_retailprice": 2999.99,
+            "product_sellingprice": 2699.99,
+            "product_discount_percentage": 10,
+            "product_size": "7,8,9,10,11",
+            "product_quantity": 1,
+            "product_availability": "In Stock",
+            "product_imageurl": [
+                {
+                    "type": "image/webp",
+                    "name": "1734678404564_adidas_sport_shoes1.webp",
+                    "path": "http://localhost:5000/multipleuploaddocuments/1734678404564_adidas_sport_shoes1.webp",
+                    "size": 4220
+                },
+                {
+                    "type": "image/webp",
+                    "name": "1734678404564_adidas_sport_shoes2.webp",
+                    "path": "http://localhost:5000/multipleuploaddocuments/1734678404564_adidas_sport_shoes2.webp",
+                    "size": 3868
+                },
+                {
+                    "type": "image/webp",
+                    "name": "1734678404565_adidas_sport_shoes3.webp",
+                    "path": "http://localhost:5000/multipleuploaddocuments/1734678404565_adidas_sport_shoes3.webp",
+                    "size": 7430
+                },
+                {
+                    "type": "image/webp",
+                    "name": "1734678404568_adidas_sport_shoes4.webp",
+                    "path": "http://localhost:5000/multipleuploaddocuments/1734678404568_adidas_sport_shoes4.webp",
+                    "size": 3124
+                }
+            ],
+            "__v": 0
+        }
+    ]
+}
+=========================
+5.URL:http://localhost:5000/customer/editprofile?id=676273b5e5b2adb75d0d60eb
+
+Request Type:PUT 
+
+Request Body:{       
+       "name": "rahul sharma",
+        "mobile": "8987876582",
+            "state": "M.P",
+            "city": "Ujjain",
+            "pincode": "456337",
+        "gender": "Male"
+}
+Response:{
+    "success": true,
+    "msg": "Customer Record Updated Successfully !",
+    "record": {
+        "_id": "676273b5e5b2adb75d0d60eb",
+        "name": "rahul sharma",
+        "email": "rahulsharma@gmail.com",
+        "password": "$2b$10$j6WKeyyluDlOnMwAifcCI.2YbGRxQE0XEEBqg94u7lo4QFswZl.gS",
+        "mobile": "8987876582",
+        "address": {
+            "_id": "676bac69800f89a32abb10e1"
+        },
+        "gender": "Male",
+        "role": "customer",
+        "status": 0,
+        "info": "Wed Dec 18 2024 12:33:05 GMT+0530 (India Standard Time)",
+        "__v": 0
+    }
+}
+=========================
+6.URL:http://localhost:5000/senduserpasswordresetemail
+Request Type:POST 
+Request Body:{
+    "email":"videhjaiswal@gmail.com"
+}
+Response:{
+    "success": true,
+    "msg": "Password Reset Email Send...Please Check Your Email",
+    "Info": {
+        "accepted": [
+            "videhjaiswal@gmail.com"
+        ],
+        "rejected": [],
+        "ehlo": [
+            "SIZE 35882577",
+            "8BITMIME",
+            "AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH",
+            "ENHANCEDSTATUSCODES",
+            "PIPELINING",
+            "CHUNKING",
+            "SMTPUTF8"
+        ],
+        "envelopeTime": 799,
+        "messageTime": 1223,
+        "messageSize": 903,
+        "response": "250 2.0.0 OK  1735110717 d9443c01a7336-219dca01940sm99692665ad.237 - gsmtp",
+        "envelope": {
+            "from": "vjuniversal1@gmail.com",
+            "to": [
+                "videhjaiswal@gmail.com"
+            ]
+        },
+        "messageId": "<d1803ecf-6415-8140-6f26-62f156bde88f@gmail.com>"
+    },
+    "id": "676bafffa0ecd60c552e5682",
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjdXN0b21lcl9pZCI6IjY3NmJhZmZmYTBlY2Q2MGM1NTJlNTY4MiIsImlhdCI6MTczNTExMDcxNCwiZXhwIjoxNzM1MTEyNTE0fQ._6Sf0U6_bLmo_tqj-s8uRUXaB8c9_V8cybxhREtYQ58"
+}
+===========
+7.URL:http://localhost:5000/userpasswordreset?id=676bafffa0ecd60c552e5682&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjdXN0b21lcl9pZCI6IjY3NmJhZmZmYTBlY2Q2MGM1NTJlNTY4MiIsImlhdCI6MTczNTExMDcxNCwiZXhwIjoxNzM1MTEyNTE0fQ._6Sf0U6_bLmo_tqj-s8uRUXaB8c9_V8cybxhREtYQ58
+
+Request Type:POST 
+Request Body:{ 
+    "password":"123456", 
+    "confirm_password":"123456" 
+}
+
+Response:{
+    "success": true,
+    "msg": "Password reset successfully",
+    "record": {
+        "_id": "676bafffa0ecd60c552e5682",
+        "name": "videh jaiswal",
+        "email": "videhjaiswal@gmail.com",
+        "password": "$2b$10$ewQRtQQ3.NHkBldHClWXJ.vSBQPYt7XcArrN8Z99pZi6fv1rxTbcW",
+        "mobile": "8987876599",
+        "address": {
+            "state": "M.P",
+            "city": "Indore",
+            "pincode": "452003",
+            "_id": "676bafffa0ecd60c552e5683"
+        },
+        "gender": "Male",
+        "role": "customer",
+        "status": 0,
+        "info": "Wed Dec 25 2024 12:38:09 GMT+0530 (India Standard Time)",
+        "__v": 0
+    }
+}
+============================
+8.http://localhost:5000/customer/uploaddocument
+Request Type:POST 
+Request Body:{
+    customer_id:676bafffa0ecd60c552e5682,
+    upload_doc:profilepic.png
+}
+Response:
+{
+    "success": true,
+    "post": {
+        "upload_doc": "http://localhost:5000/singleupload/1735198475437_profilepic.png",
+        "customer_id": "676bafffa0ecd60c552e5682",
+        "_id": "676d070bf620c2be5753a4a6",
+        "__v": 0
+    }
+}
+===================================
+9.URL:http://localhost:5000/admin/deleteproduct?product_id=67651784c88012853d29d294
+
+Request Type:DELETE 
+
+Response:{
+    "status": true,
+    "msg": "Product Deleted Successfully"
+}
+===================================
+10.URL:http://localhost:5000/admin/customerlist
+Request Type:GET 
+Response:{
+    "status": true,
+    "list": [
+        {
+            "_id": "676273b5e5b2adb75d0d60eb",
+            "name": "rahul sharma",
+            "email": "rahulsharma@gmail.com",
+            "password": "$2b$10$j6WKeyyluDlOnMwAifcCI.2YbGRxQE0XEEBqg94u7lo4QFswZl.gS",
+            "mobile": "8987876582",
+            "address": {
+                "_id": "676bac69800f89a32abb10e1"
+            },
+            "gender": "Male",
+            "role": "customer",
+            "status": 0,
+            "info": "Wed Dec 18 2024 12:33:05 GMT+0530 (India Standard Time)",
+            "__v": 0
+        },
+        {
+            "_id": "676bafffa0ecd60c552e5682",
+            "name": "videh jaiswal",
+            "email": "videhjaiswal@gmail.com",
+            "password": "$2b$10$ewQRtQQ3.NHkBldHClWXJ.vSBQPYt7XcArrN8Z99pZi6fv1rxTbcW",
+            "mobile": "8987876599",
+            "address": {
+                "state": "M.P",
+                "city": "Indore",
+                "pincode": "452003",
+                "_id": "676bafffa0ecd60c552e5683"
+            },
+            "gender": "Male",
+            "role": "customer",
+            "status": 0,
+            "info": "Wed Dec 25 2024 12:38:09 GMT+0530 (India Standard Time)",
+            "__v": 0
+        }
+    ]
+}
+==================
+11.URL:http://localhost:5000/customer/profile?id=676273b5e5b2adb75d0d60eb
+Request Type:GET 
+Response:
+{
+    "record": {
+        "_id": "676273b5e5b2adb75d0d60eb",
+        "name": "rahul sharma",
+        "email": "rahulsharma@gmail.com",
+        "password": "$2b$10$j6WKeyyluDlOnMwAifcCI.2YbGRxQE0XEEBqg94u7lo4QFswZl.gS",
+        "mobile": "8987876582",
+        "address": {
+            "_id": "676bac69800f89a32abb10e1"
+        },
+        "gender": "Male",
+        "role": "customer",
+        "status": 0,
+        "info": "Wed Dec 18 2024 12:33:05 GMT+0530 (India Standard Time)",
+        "__v": 0
+    },
+    "status": true
+}
+============================
+12.URL:http://localhost:5000/admin/managecustomer?id=676273b5e5b2adb75d0d60eb&s=verify
+Request Type:PUT 
+Response{
+    "success": true,
+    "msg": {
+        "_id": "676273b5e5b2adb75d0d60eb",
+        "name": "rahul sharma",
+        "email": "rahulsharma@gmail.com",
+        "password": "$2b$10$j6WKeyyluDlOnMwAifcCI.2YbGRxQE0XEEBqg94u7lo4QFswZl.gS",
+        "mobile": "8987876582",
+        "address": {
+            "_id": "676bac69800f89a32abb10e1"
+        },
+        "gender": "Male",
+        "role": "customer",
+        "status": 1,
+        "info": "Wed Dec 18 2024 12:33:05 GMT+0530 (India Standard Time)",
+        "__v": 0
+    }
+}
+============================
+13.URL:http://localhost:5000/admin/managecustomer?id=676273b5e5b2adb75d0d60eb&s=block
+Request Type:PUT 
+Response:{
+    "success": true,
+    "msg": {
+        "_id": "676273b5e5b2adb75d0d60eb",
+        "name": "rahul sharma",
+        "email": "rahulsharma@gmail.com",
+        "password": "$2b$10$j6WKeyyluDlOnMwAifcCI.2YbGRxQE0XEEBqg94u7lo4QFswZl.gS",
+        "mobile": "8987876582",
+        "address": {
+            "_id": "676bac69800f89a32abb10e1"
+        },
+        "gender": "Male",
+        "role": "customer",
+        "status": 0,
+        "info": "Wed Dec 18 2024 12:33:05 GMT+0530 (India Standard Time)",
+        "__v": 0
+    }
+}
+==============
+14.URL:http://localhost:5000/admin/managecustomer?id=676273b5e5b2adb75d0d60eb
+Request Type:PUT
+Response:{
+    "success": true,
+    "msg": "Record Delete Successfully!!"
+}
+==============
+15.URL:http://localhost:5000/customer/cart?customer_id=676e57c6822de3c8c34c94bf
+Request Type:POST 
+Request Body:{ 
+            "product_id":"676e4fa800ada9e4a4ebaa33", 
+            "product_quantity":5, 
+            "product_brand":"Adidas", 
+            "product_variant_name":"Sport Shoes",
+            "product_description":"Awesome Adidas Sport Shoes",
+            "product_price":2699.99,
+            "product_imageurl":"http://localhost:5000/multipleuploaddocuments/1735282600080_adidas_sport_shoes1.webp" 
+}
+Response:{
+    "_id": "676e9ca9490236ad5a489ae9",
+    "customer_id": "676e57c6822de3c8c34c94bf",
+    "products": [
+        {
+            "product_id": "676e4fa800ada9e4a4ebaa33",
+            "product_quantity": 5,
+            "product_brand": "Adidas",
+            "product_variant_name": "Sport Shoes",
+            "product_description": "Awesome Adidas Sport Shoes",
+            "product_price": 2699.99,
+            "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1735282600080_adidas_sport_shoes1.webp",
+            "_id": "676e9ca9490236ad5a489aea"
+        }
+    ],
+    "modifiedOn": "2024-12-27T12:25:13.430Z",
+    "__v": 0
+}
+==============================
+16.URL:http://localhost:5000/customer/changepassword?id=676e57c6822de3c8c34c94bf
+Request Type:POST 
+Request Body:{ 
+    "oldPass":"12345", 
+    "newPass":"123456", 
+    "conPass":"123456" 
+}
+Response:{
+    "status": true,
+    "msg": "Password changed successfully",
+    "record": {
+        "_id": "676e57c6822de3c8c34c94bf",
+        "name": "rahul sharma",
+        "email": "rahulsharma@gmail.com",
+        "password": "$2b$10$oCcik0WE857P3sT7NvODY.s1b9m5RiPz68qEBf5aNlY4UqfNoKRBa",
+        "mobile": "8987876582",
+        "address": {
+            "_id": "676fa7b89b1e4ea716445f01"
+        },
+        "gender": "Male",
+        "role": "customer",
+        "status": 1,
+        "info": "Fri Dec 27 2024 12:53:00 GMT+0530 (India Standard Time)",
+        "__v": 0
+    }
+}
+==================
+17.URL:http://localhost:5000/product?id=676e4fa800ada9e4a4ebaa33
+Request Type:GET
+Response:{
+    "status": true,
+    "product": {
+        "_id": "676e4fa800ada9e4a4ebaa33",
+        "product_brand": "Adidas",
+        "product_variant_name": "Sport Shoes",
+        "product_description": "Awesome Adidas Sport Shoes",
+        "product_category": "Shoes",
+        "product_max_retailprice": 2999.99,
+        "product_sellingprice": 2699.99,
+        "product_discount_percentage": 10,
+        "product_size": "7,8,9,10,11",
+        "product_quantity": 1,
+        "product_availability": "In Stock",
+        "product_imageurl": [
+            {
+                "type": "image/webp",
+                "name": "1735282600080_adidas_sport_shoes1.webp",
+                "path": "http://localhost:5000/multipleuploaddocuments/1735282600080_adidas_sport_shoes1.webp",
+                "size": 4220
+            },
+            {
+                "type": "image/webp",
+                "name": "1735282600081_adidas_sport_shoes2.webp",
+                "path": "http://localhost:5000/multipleuploaddocuments/1735282600081_adidas_sport_shoes2.webp",
+                "size": 3868
+            },
+            {
+                "type": "image/webp",
+                "name": "1735282600081_adidas_sport_shoes3.webp",
+                "path": "http://localhost:5000/multipleuploaddocuments/1735282600081_adidas_sport_shoes3.webp",
+                "size": 7430
+            },
+            {
+                "type": "image/webp",
+                "name": "1735282600083_adidas_sport_shoes4.webp",
+                "path": "http://localhost:5000/multipleuploaddocuments/1735282600083_adidas_sport_shoes4.webp",
+                "size": 3124
+            }
+        ],
+        "__v": 0
+    }
+}
+=======================
+18.URL:http://localhost:5000/customer/cartdetails?customer_id=676e57c6822de3c8c34c94bf
+
+Request Type:GET 
+Response:{
+    "status": true,
+    "cartdetails": {
+        "_id": "676fa27bb2a2240a9a384866",
+        "customer_id": "676e57c6822de3c8c34c94bf",
+        "products": [
+            {
+                "product_id": "676e7cd5cb1948b6f2dd5529",
+                "product_quantity": 2,
+                "product_brand": "Puma",
+                "product_variant_name": "Sport Shoes",
+                "product_description": "Awesome Puma Sport Shoes",
+                "product_price": 2999.99,
+                "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1735294164981_puma_sport_shoes1.webp",
+                "_id": "676fa27bb2a2240a9a384867"
+            },
+            {
+                "product_id": "676e4fa800ada9e4a4ebaa33",
+                "product_quantity": 2,
+                "product_brand": "Adidas",
+                "product_variant_name": "Sport Shoes",
+                "product_description": "Awesome Adidas Sport Shoes",
+                "product_price": 2699.99,
+                "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1735282600080_adidas_sport_shoes1.webp",
+                "_id": "676fa2b5b2a2240a9a38486b"
+            }
+        ],
+        "modifiedOn": "2024-12-28T07:02:19.030Z",
+        "__v": 1
+    }
+}
+=======================
+19.URL:http://localhost:5000/customer/deletecart?_id=676fa27bb2a2240a9a384866&product_id=676e4fa800ada9e4a4ebaa33
+
+Request Type:PUT 
+Response:{
+    "success": true,
+    "msg": "Product Deleted Successfully !",
+    "cart": {
+        "_id": "676fa27bb2a2240a9a384866",
+        "customer_id": "676e57c6822de3c8c34c94bf",
+        "products": [],
+        "modifiedOn": "2024-12-28T07:02:19.030Z",
+        "__v": 1
+    }
+}
+========================
+20.URL:http://localhost:5000/customer/profilepic?id=679df40fcc2ab65138ff78f8
+Request Type:GET
+Response:{
+    "record": [
+        {
+            "_id": "67a312d60e4f113e364093b4",
+            "upload_doc": "http://localhost:5000/singleupload/1738740438271_EPFO_Logo.png",
+            "customer_id": "679df40fcc2ab65138ff78f8",
+            "__v": 0
+        }
+    ],
+    "status": true
+}
+==========================
+21.URL:http://localhost:5000/customer/emptycart?customer_id=67a9aac2d70e8a0ea1ed8e4f
+Request Type:GET 
+Response:{
+    "success": true,
+    "msg": "Cart is Empty Successfully"
+}
+==================
+22.URL:http://localhost:5000/customer/orders?customer_id=67a9aac2d70e8a0ea1ed8e4f
+Request Body:POST 
+Request Type:{
+    "product_brand":"Puma",
+    "product_variant_name":"Sport Shoes",
+    "product_sellingprice":"2999.99",
+    "product_description":"Nice Puma Sport Shoes",
+    "product_quantity":"1",
+    "product_imgurl":"http://localhost:5000/multipleuploaddocuments/1735294164981_puma_sport_shoes1.webp"
+}
+Response:{
+    "success": true,
+    "msg": "Order Created Successfully",
+    "order": {
+        "customer_id": "67a9aac2d70e8a0ea1ed8e4f",
+        "product_brand": "Puma",
+        "product_variant_name": "Sport Shoes",
+        "product_description": "Nice Puma Sport Shoes",
+        "product_sellingprice": 2999.99,
+        "product_quantity": 1,
+        "_id": "67add54e414595f33388c93f"
+    }
+}
+==================
+23.URL:http://localhost:5000/customer/orderlist?customer_id=67a9aac2d70e8a0ea1ed8e4f
+
+Request Type:GET
+
+Response:
+{
+    "success": true,
+    "orders": [
+        {
+            "_id": "67aee648e69af0d5495d0cdd",
+            "customer_id": "67a9aac2d70e8a0ea1ed8e4f",
+            "orders": [
+                {
+                    "product_id": "676e7cd5cb1948b6f2dd5529",
+                    "product_quantity": 1,
+                    "product_brand": "Puma",
+                    "product_variant_name": "Sport Shoes",
+                    "product_description": "Nice Puma Sport Shoes",
+                    "product_price": 2999.99,
+                    "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1735294164981_puma_sport_shoes1.webp",
+                    "_id": "67aee5f8e69af0d5495d0cd4"
+                }
+            ],
+            "modifiedOn": "2025-02-14T06:44:24.265Z",
+            "__v": 0
+        }
+    ]
+}
+==================
+24.URL:http://localhost:5000/admin/vieworders
+Request Type:GET 
+Response:{
+    "success": true,
+    "vieworders": [
+        {
+            "_id": "67b2da1e55dce76c0fe419e6",
+            "customer_id": "67a9aac2d70e8a0ea1ed8e4f",
+            "orders": [
+                {
+                    "product_id": "676e7cd5cb1948b6f2dd5529",
+                    "product_quantity": 2,
+                    "product_brand": "Puma",
+                    "product_variant_name": "Sport Shoes",
+                    "product_description": "Nice Puma Sport Shoes",
+                    "product_price": 2999.99,
+                    "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1735294164981_puma_sport_shoes1.webp",
+                    "_id": "67b2da1e55dce76c0fe419e7"
+                },
+                {
+                    "product_id": "676e7cd5cb1948b6f2dd5529",
+                    "product_quantity": 2,
+                    "product_brand": "Puma",
+                    "product_variant_name": "Sport Shoes",
+                    "product_description": "Nice Puma Sport Shoes",
+                    "product_price": 2999.99,
+                    "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1735294164981_puma_sport_shoes1.webp",
+                    "_id": "67b2da4b55dce76c0fe419fc"
+                },
+                {
+                    "product_id": "676e4fa800ada9e4a4ebaa33",
+                    "product_quantity": 2,
+                    "product_brand": "Adidas",
+                    "product_variant_name": "Sport Shoes",
+                    "product_description": "Awesome Adidas Sport Shoes",
+                    "product_price": 2699.99,
+                    "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1735282600080_adidas_sport_shoes1.webp",
+                    "_id": "67b2daa755dce76c0fe41a15"
+                }
+            ],
+            "modifiedOn": "2025-02-17T06:41:34.955Z",
+            "__v": 2
+        },
+        {
+            "_id": "67b2db4455dce76c0fe41a3c",
+            "customer_id": "67adae15ea9ab5fc1cac17a8",
+            "orders": [
+                {
+                    "product_id": "67ad979ff1edb77f2222e6be",
+                    "product_quantity": 3,
+                    "product_brand": "Adidas",
+                    "product_variant_name": "TShirt",
+                    "product_description": "Adidas Awesome TShirt",
+                    "product_price": 999.99,
+                    "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1739429791818_adidas_tshirt1.webp",
+                    "_id": "67b2db4455dce76c0fe41a3d"
+                },
+                {
+                    "product_id": "676e4fa800ada9e4a4ebaa33",
+                    "product_quantity": 1,
+                    "product_brand": "Adidas",
+                    "product_variant_name": "Sport Shoes",
+                    "product_description": "Awesome Adidas Sport Shoes",
+                    "product_price": 2699.99,
+                    "product_imageurl": "http://localhost:5000/multipleuploaddocuments/1735282600080_adidas_sport_shoes1.webp",
+                    "_id": "67b2db6f55dce76c0fe41a54"
+                }
+            ],
+            "modifiedOn": "2025-02-17T06:46:28.529Z",
+            "__v": 1
+        }
+    ]
+}
+

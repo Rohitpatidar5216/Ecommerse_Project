@@ -1,0 +1,36 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+/* nav {
+  background-color: purple;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 60px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.258);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font: 300 1.5rem "Roboto", sans-serif;
+  padding: 1rem;
+  margin: 0 2vmax;
+}
+
+.js-pscroll {
+  position: relative;
+  overflow: hidden;
+} */
+
+.active1 {
+  font-weight: bold;
+  color: brown;
+}
+.inactive1 {
+  font-weight: bold;
+  color: black;
+}
